@@ -1,7 +1,12 @@
 Welcome to the LDLib wiki!
 
-
 # LDLib
+  **SyncData</summary>
+  
+  - [Annotations](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Annotations)
+  - [Setup Environment](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Environment)
+  - [Support Types](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Support-Types)
+
   **UI Editor Basic Tutorial**
   
   - [Tutorial 1: Start](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-1:-Start)
