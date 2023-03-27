@@ -1,7 +1,7 @@
 Welcome to the LDLib wiki!
 
 # LDLib
-  **SyncData</summary>
+  **SyncData**
   
   - [Annotations](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Annotations)
   - [Setup Environment](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Environment)
