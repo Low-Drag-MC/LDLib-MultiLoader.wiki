@@ -69,7 +69,7 @@ public void rpcLogic(Direction value1, int value2) {
 * `rpcToServer`: send to server.
 
 ## `@ReadOnlyManaged`
-Some class types do not support instance, and they must be `final` and cannot be changed. (e.g. class type with `IContentChangeAware` is read only, they can be synchronized and persisted, but cannot modify their instance references). If you want this field not to be `finnal`, it may be `null`, and the instance may changed, you can use `@ReadOnlyManaged`.
+Some class types do not support instance, and they must be `final` and cannot be changed. (e.g. class type with `ITagSerializable` is read only, they can be synchronized and persisted, but cannot modify their instance references). If you want this field not to be `finnal`, it may be `null`, and the instance may changed, you can use `@ReadOnlyManaged`.
 ```java
 @DescSynced
 @Persisted
