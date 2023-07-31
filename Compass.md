@@ -58,8 +58,12 @@ The section configuration is as follows:
 * `items`: Pressing `[C]` when you're looking hover toolips at specifc items for a while will quickly open the compass system.
 
 ### Page
-Pages are configured using xml, you can learn it by reading the example below. The comments detail the purpose of tags in xml.
+Pages are configured using xml, you can learn it by reading the ttuto [Compass XML](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass-XML). The comments detail the purpose of tags in xml.
 
 `Localization`: You can localize xml files by placing them in different language folders. such as: 
 * en_us: `assets/ldlib/compass/pages/en_us/my_page.xml`
 * zh_cn: `assets/ldlib/compass/pages/zh_cmn/my_page.xml`
+
+## Example
+unzip it under the `.minecraft/ldlib/assets/...`
+[example.zip](https://github.com/Low-Drag-MC/LDLib-Architectury/files/12213577/example.zip)
