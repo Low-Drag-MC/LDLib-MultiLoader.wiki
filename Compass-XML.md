@@ -68,3 +68,39 @@ We will breifly inllustrates tags in the xml.
     <image width="100" height="100" type="item" url="minecraft:stone"/>
 </page>
 ```
+
+## Recipe
+```xml
+<page>
+    <recipe id="minecraft:barrel"/> <!--recipe id-->
+</page>
+```
+
+## Ingredient
+```xml
+<page>
+    <ingredient>
+	<item item="minecraft:stick" count="3"/>
+	<item tag="minecraft:ores" forge-tag="forge:ores/gold" fabric-tag="c:ores/gold" count="64"/>
+	<fluid fluid="minecraft:lava" count="64000"/>
+    </ingredient>
+</page>
+```
+
+## Scene
+```xml
+<page>
+    <scene height="300"> <!-- draggable="false" scalable="false" zoom="6" camera="perspective" can also be set here-->
+	<page>
+	    <block pos="0 0 0" block="minecraft:glass"/>
+	    <block pos="1 0 0" block="minecraft:dirt" item-tips="true"/>
+	    <block pos="0 0 1" block="minecraft:furnace">hover info</block>
+	</page>
+         <page>
+	    <block pos="0 0 0" block="minecraft:redstone"/>
+	    <block pos="1 0 0" block="minecraft:wool" item-tips="true"/>
+	    <block pos="0 0 1" block="minecraft:grass">hover info</block>
+	</page>
+    </scene>
+</page>
+```
