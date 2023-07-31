@@ -181,3 +181,12 @@ We will breifly inllustrates labels in the xml.
     </compass>
 </page>
 ```
+
+## Useful command to get the nbt of the blockentity.
+It's inevitable that when you're writing a scene you'll come across some blocks that require nbt to be set. 
+
+while you can get it by `/data get block` you can't copy it in the game.
+
+Ldlib provides a command to help you get the nbt of a block in your game and copy it to the clipboard.
+
+`/ldlib copy_tag [pos]`: chat panel will show the tag when you execute this command. and you mouse click the `[Copy to clipboard]` in the chat panel to copy to the clipboard.
