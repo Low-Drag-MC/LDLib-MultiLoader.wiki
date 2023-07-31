@@ -28,7 +28,7 @@ The section configuration is as follows:
 }
 ```
 * `priority`: The lower the priority, the higher in the list.
-* `section_id`: The unique identification id of a section is determined by the path to the configuration file. For example, if a section file is located at `assets/ldlib/compass/sections/my_section.json`, then its `section_id` should be `gtceu:my_section`
+* `section_id`: The unique identification id of a section is determined by the path to the configuration file. For example, if a section file is located at `assets/gtceu/compass/sections/my_section.json`, then its `section_id` should be `gtceu:my_section`
 
 ### Node
 The section configuration is as follows:
@@ -58,4 +58,8 @@ The section configuration is as follows:
 * `items`: Pressing `[C]` when you're looking hover toolips at specifc items for a while will quickly open the compass system.
 
 ### Page
+Pages are configured using xml, you can learn it by reading the example below. The comments detail the purpose of tags in xml.
 
+`Localization`: You can localize xml files by placing them in different language folders. such as: 
+* en_us: `assets/ldlib/compass/pages/en_us/my_page.xml`
+* zh_cn: `assets/ldlib/compass/pages/zh_cmn/my_page.xml`
