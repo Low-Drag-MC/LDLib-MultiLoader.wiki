@@ -1,6 +1,14 @@
 # LDLib
 ### 1. [Home](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki)
 <details>
+  <summary>Compass</summary>
+  
+  - [Compass](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass)
+  - [Compass XML](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass-XML)
+
+</details>
+
+<details>
   <summary>SyncData</summary>
   
   - [Annotations](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/SyncData-Annotations)
