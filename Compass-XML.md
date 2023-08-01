@@ -90,7 +90,7 @@ We will breifly inllustrates labels in the xml.
 ## Scene
 ```xml
 <page>
-    <scene height="300"> <!-- draggable="false" scalable="false" zoom="6" camera="perspective" can also be set here-->
+    <scene height="300"> <!-- draggable="false" scalable="false" zoom="6" camera="perspective"  yaw="25"can also be set here-->
 	<page>
 	    <block pos="0 0 0" block="minecraft:glass"/>
 	    <block pos="1 0 0" block="minecraft:dirt" item-tips="true"/>
@@ -108,7 +108,7 @@ We will breifly inllustrates labels in the xml.
 ## Compass
 ```xml
 <page>
-    <compass> <!-- scene="true" height="250" zoom="6" can also be set here-->
+    <compass> <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camaera="perspective" yaw="25" can also be set here-->
         <!-- Frames divide the animation into different parts, similar to how the animation is segmented in a ponder. Frames are executed sequentially.-->
         <frame> <!-- duration="-1" delay="0"-->
             <description>
