@@ -58,9 +58,13 @@ TypedPayloadRegistries.register(Class<T> clazz, Supplier<T> factory, IAccessor a
 
 Forge:
 ```java
-public init() {
-    // before FMLCommonSetupEvent
-    register(FriendlyBufPayload.class, FriendlyBufPayload::new, new GTRecipeAccessor(), 1000);
+@LDLibPlugin
+public class LDLibPlugin implements ILDLibPlugin {
+    @Override
+    public void onLoad() {
+        // in ldlib plugin
+        register(FriendlyBufPayload.class, FriendlyBufPayload::new, new GTRecipeAccessor(), 1000);
+    }
 }
 ```
 
