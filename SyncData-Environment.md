@@ -84,3 +84,22 @@ public class MyBlockEntity extends BlockEntity implements IAsyncAutoSyncBlockEnt
     }
 }
 ```
+
+
+## Using `@Persisted` fields in initialization code
+
+Loading those fields usually happens during the chunk load, which does not guarantee a safe environment to perform any additional operations.
+
+If initialization needs to access the values of any `@Persisted` fields, it needs to be scheduled to happen on the next tick instead:
+
+```java
+public void onLoad() {
+    if (!LDLib.isRemote()) {
+        getLevel().getServer().tell(new TickTask(0, this::initialize));
+    }
+}
+
+public void initialize() {
+    // init code here
+}
+```
