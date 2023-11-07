@@ -3,7 +3,7 @@ We will breifly inllustrates labels in the xml.
 ## generic attributes
 ```xml
 <page>
-  <xxx top-margin="10" bottom-margin="10">
+  <xxx top-margin="10" bottom-margin="10" left-margin="10", right-margin="10">
   <!--margin is a generic property that represents the amount of space reserved between the previous component and the next component. The default is 0.-->
   </xxx>
 </page>
@@ -34,6 +34,9 @@ We will breifly inllustrates labels in the xml.
         Lorem ipsum dolor sit amet, consectetur adipisicing elit,
         <style underlined="true" link="ldlib:test_node2">
             link to node2
+        </style>
+        <style underlined="true" url-link="https://github.com/Low-Drag-MC/LDLib-Architectury">
+            link to url
         </style>
         sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         <style color="#ffff0000" hover-info="hover tooltips">
