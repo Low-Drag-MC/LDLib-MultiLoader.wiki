@@ -28,6 +28,8 @@ The user can jump back and forth between frames, but not to a specific moment of
     </compass>
 </page>
 ```
+<img width="564" alt="image" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/6958aeb0-584b-4fb3-b7b4-5dff2492cfd7">
+
 
 ### Actions
 Actions are used under the `<frame/>` tag.
@@ -49,6 +51,10 @@ Actions are executed sequentially, and the next action is executed if and only i
     </scene>
 <frame>
 ```
+<img width="529" alt="image" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/bf2492a8-1479-4762-bbdb-71c47f19b2d1">
+
+***
+
 
 ***
 ```xml
