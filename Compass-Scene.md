@@ -54,7 +54,52 @@ Actions are executed sequentially, and the next action is executed if and only i
 <img width="529" alt="image" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/bf2492a8-1479-4762-bbdb-71c47f19b2d1">
 
 ***
+#### `<information/>`
+Action information: display text and images on top
+```xml
+<information>
+    <style bold="true" color="#ffff0000"><lang key="ldlib.author"/></style>
+</information>
+<information type="item" url="minecraft:apple">
+    item
+</information>
+<information type="resource" url="ldlib:textures/gui/icon.png">
+    image
+</information>
+<information type="shader" url="ldlib:fbm">
+    shader
+</information>
+```
+### `<scene/>`
+Action scene: Animate the scene. **Notice that all the operations under the `<scene/>` are performing simultaneously**. More than one `<scene/>` label should be used when the operation is sequential.
 
+Operations: `<add/>`, `<remove/>`, `<modify/>`, `<add-entity/>`, `<modify-entity/>`, `<remoge-entity/>`, `<rotation/>`, `<highlight/>`, `<tooltip/>`
+
+#### `<add/>`
+```xml
+<!--add block to the scene with animation-->
+<add pos="0 0 0" block="minecraft:glass"/>
+<!--add block with properties-->
+<add pos="1 1 0" block="minecraft:campfire">
+    <properties name="lit" value="false"/>
+</add>
+<!--add block with nbt for blockentity-->
+<add pos="3 0 1" block="minecraft:chest">
+    <nbt>
+        {
+            Items: [
+                {
+                    Count: 63b,
+                    Slot: 0b,
+                    id: "minecraft:coal_block"
+                }
+            ]
+        }
+    </nbt>
+</add>
+<add pos="0 1 0" offset="3 1 0" duration="40" block="minecraft:glass"/>
+<!--offset: animation offset, duration: animation duration-->
+```
 
 ***
 ```xml
