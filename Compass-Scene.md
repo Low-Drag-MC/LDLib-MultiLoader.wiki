@@ -201,10 +201,11 @@ Operations: `<add/>`, `<remove/>`, `<modify/>`, `<add-entity/>`, `<modify-entity
 ```
 ***
 ### Example
-
-Lets check how do the aboves actions look like!!
+Now lets review the compass structure:
 
 <img width="1399" alt="WechatIMG44" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/1d82ec46-a924-4b0f-a3f6-031bf6843829">
+
+Lets check how do the aboves actions look like!!
 
 ![demo](https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/61049a49-ba82-414f-8aa2-d88eb3084f72)
 
