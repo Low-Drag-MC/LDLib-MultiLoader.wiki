@@ -15,17 +15,37 @@ The user can jump back and forth between frames, but not to a specific moment of
     <compass>
         <frame>
             <description>F1</description>
+            <!--actions-->
         </frame>
         <frame>
             <description>F2</description>
+            <!--actions-->
         </frame>
         <frame>
             <description>F3</description>
+            <!--actions-->
         </frame>
     </compass>
 </page>
 ```
 
+### Actions
+Actions are used under the `<frame/>` tag.
+There are two types of built-in actions `<information/>` and `<scene/>`. You can register custom actions via Java if you want.
+
+Actions are executed sequentially, and the next action is executed if and only if the last action is completed, but this can be adjusted using the following attributes, similar to ppt animation:
+ - delay: delay time after last action finish.
+ - start-before-last: start this action while the last one is performing.
+```xml
+<frame>
+    <information type="item" url="minecraft:apple">
+        <style bold="true" color="#ffff0000"><lang key="ldlib.author"/></style>
+    </information>
+    <scene>
+        <add pos="0 0 0" block="minecraft:glass"/>
+    </scene>
+<frame>
+```
 
 ***
 ```xml
