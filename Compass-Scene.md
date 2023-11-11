@@ -3,8 +3,26 @@
 Compass Scene is inspired by the ponder. The difference is that you don't need to write code, and all scenes can be implemented through `xml`. This page details how to configure a scene.
 
 ***
+### `<compass/>`
+Prepare your scene settings:
+* `scene`: only use the scene (disable the information above)
+* `height`: scene height
+* `zoom`: zoom intial value
+* `range`: plane range intial value
+* `draggable`: whether the scene is draggable
+* `scalable`: whether the scene is scalable
+* `camera`: camera mode, `perspective` or `ortho`
+* `yaw`: yad intial value
+* `tick-scene`: should the scene try to call objects' tick functions, such as blockentities, entities, particles.
+```xml
+<page>
+    <compass tick-scene="true"> 
+    <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camera="perspective" yaw="25" tick-scene="false" can also be set here-->
+    </compass>
+</page>
+```
 
-### `<Frame/>`
+### `<frame/>`
 The compass scene consists of many `<frame>`. `<frame>` refers to a chapter/section of the scene animation.
 
 The user can jump back and forth between frames, but not to a specific moment of animation within the frame.
@@ -49,12 +67,12 @@ Actions are executed sequentially, and the next action is executed if and only i
     <scene start-before-last="true">
         <add pos="0 0 0" block="minecraft:glass"/>
     </scene>
-<frame>
+</frame>
 ```
 <img width="529" alt="image" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/bf2492a8-1479-4762-bbdb-71c47f19b2d1">
 
 ***
-#### `<information/>`
+### `<information/>`
 Action information: display text and images on top
 ```xml
 <information>
@@ -185,7 +203,7 @@ Operations: `<add/>`, `<remove/>`, `<modify/>`, `<add-entity/>`, `<modify-entity
 ### Example
 ```xml
 <page>
-    <compass tick-scene="true"> <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camaera="perspective" yaw="25" tick-scene="false" can also be set here-->
+    <compass tick-scene="true"> <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camera="perspective" yaw="25" tick-scene="false" can also be set here-->
         <!-- Frames divide the animation into different parts, similar to how the animation is segmented in a ponder. Frames are executed sequentially.-->
         <frame> <!-- duration="-1" delay="0"-->
             <description>
