@@ -201,52 +201,56 @@ We will breifly inllustrates labels in the xml.
                     </nbt>
                 </add-entity>
             </scene>
-            <frame delay="40">
-                <scene>
-                    <!-- modify entity's tag and position by id-->
-                    <modify-entity pos="3 0 3" id="12">
-                        <nbt>
-                            {
-                                Inventory: [
-                                    {
-                                        Count: 1b,
-                                        Slot: 0b,
-                                        id: "minecraft:stone_sword",
-                                        tag: {
-                                            Damage: 0
-                                        }
+        </frame>
+        <frame delay="40">
+            <description>
+                <!-- Describes the frame, shows it on hovertooltips, and has the same syntax as the text label-->
+                section 3.
+            </description>
+            <scene>
+                <!-- modify entity's tag and position by id-->
+                <modify-entity pos="3 0 3" id="12">
+                    <nbt>
+                        {
+                            Inventory: [
+                                {
+                                    Count: 1b,
+                                    Slot: 0b,
+                                    id: "minecraft:stone_sword",
+                                    tag: {
+                                        Damage: 0
                                     }
-                                ],
-                                SelectedItemSlot: 0,
-                                Rotation: [
-                                    -30f,
-                                    0f
-                                ]
-                            }
-                        </nbt>
-                    </modify-entity>
-                </scene>
-                <scene>
-                    <rotation degree="180"/>
-                    <tooltip pos="3 0.7 3" duration="60" screen-offset="0.2 0.5">
-                        Carry a sword to fight!
-                    </tooltip>
-                </scene>
-                <scene>
-                    <!-- remove entity by id-->
-                    <remove-entity id="12" force="true"/>
-                </scene>
-            </frame>
+                                }
+                            ],
+                            SelectedItemSlot: 0,
+                            Rotation: [
+                                -30f,
+                                0f
+                            ]
+                        }
+                    </nbt>
+                </modify-entity>
+            </scene>
+            <scene>
+                <rotation degree="180"/>
+                <tooltip pos="3 0.7 3" duration="60" screen-offset="0.2 0.5">
+                    Carry a sword to fight!
+                </tooltip>
+            </scene>
+            <scene>
+                <!-- remove entity by id-->
+                <remove-entity id="12" force="true"/>
+            </scene>
         </frame>
     </compass>
 </page>
 ```
 
-## Useful command to get the nbt of the blockentity.
-It's inevitable that when you're writing a scene you'll come across some blocks that require nbt to be set. 
+## Useful command to get the nbt of the blockentity/entity.
+It's inevitable that when you're writing a scene you'll come across some blocks/entities that require nbt to be set. 
 
-while you can get it by `/data get block` you can't copy it in the game.
+while you can get it by `/data get block/entity` you can't copy it in the game.
 
-Ldlib provides a command to help you get the nbt of a block in your game and copy it to the clipboard.
+Ldlib provides a command to help you get the nbt of a block/entity in your game and copy it to the clipboard.
 
-`/ldlib copy_tag [pos]`: chat panel will show the tag when you execute this command. and you mouse click the `[Copy to clipboard]` in the chat panel to copy to the clipboard.
+`/ldlib copy_block_tag [pos]` / `/ldlib copy_entity_tag [entity_selector]`: chat panel will show the tag when you execute this command. and you mouse click the `[Copy to clipboard]` in the chat panel to copy to the clipboard.
