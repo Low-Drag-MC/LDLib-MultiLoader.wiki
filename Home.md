@@ -6,6 +6,7 @@ Welcome to the LDLib wiki!
   
   - [Compass](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass)
   - [Compass XML](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass-XML)
+    - [Compass Scene](https://github.com/Low-Drag-MC/LDLib-Architectury/wiki/Compass-Scene)
 
   **SyncData**
   
