@@ -206,6 +206,8 @@ Lets check how do the aboves actions look like!!
 
 <img width="1399" alt="WechatIMG44" src="https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/1d82ec46-a924-4b0f-a3f6-031bf6843829">
 
+![demo](https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/61049a49-ba82-414f-8aa2-d88eb3084f72)
+
 ```xml
 <page>
     <compass tick-scene="true"> <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camera="perspective" yaw="25" tick-scene="false" can also be set here-->
