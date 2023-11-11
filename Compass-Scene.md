@@ -34,14 +34,17 @@ Actions are used under the `<frame/>` tag.
 There are two types of built-in actions `<information/>` and `<scene/>`. You can register custom actions via Java if you want.
 
 Actions are executed sequentially, and the next action is executed if and only if the last action is completed, but this can be adjusted using the following attributes, similar to ppt animation:
- - delay: delay time after last action finish.
+ - delay: delay time after last action finish. (tick)
  - start-before-last: start this action while the last one is performing.
 ```xml
 <frame>
     <information type="item" url="minecraft:apple">
         <style bold="true" color="#ffff0000"><lang key="ldlib.author"/></style>
     </information>
-    <scene>
+    <scene delay="20">
+        <add pos="1 0 1" block="minecraft:glass"/>
+    </scene>
+    <scene start-before-last="true">
         <add pos="0 0 0" block="minecraft:glass"/>
     </scene>
 <frame>
