@@ -97,11 +97,92 @@ Operations: `<add/>`, `<remove/>`, `<modify/>`, `<add-entity/>`, `<modify-entity
         }
     </nbt>
 </add>
-<add pos="0 1 0" offset="3 1 0" duration="40" block="minecraft:glass"/>
 <!--offset: animation offset, duration: animation duration-->
+<add pos="0 1 0" offset="3 1 0" duration="40" block="minecraft:glass"/>
 ```
-
+#### `<remove/>`
+```xml
+<!--remove block from the scene with animation-->
+<remove pos="0 0 0" offset="3 1 0" duration="40"/>
+```
+#### `<modify/>`
+```xml
+<!--modify a block, its kinda similar to the add label but without animation -->
+<modify pos="1 1 0" block="minecraft:campfire">
+    <properties name="lit" value="true"/>
+    <nbt>
+        {
+        }
+    </nbt>
+</modify>
+```
+#### `<add-entity/>`
+```xml
+<!-- add entities by its type name. You have to allocate it an id, or a random id will be generated-->
+<add-entity pos="0 1 0" type="minecraft:player" id="12"/>
+<!-- add entities with tag-->
+<add-entity pos="0.5 3 0.5" type="minecraft:item" id="2">
+    <nbt>
+        {
+            Item: {
+                Count: 64b,
+                id: "minecraft:spruce_door"
+            }
+        }
+    </nbt>
+</add-entity>
+```
+#### `<remove-entity/>`
+```xml
+<!-- remove entity by id-->
+<remove-entity id="12" force="true"/>
+```
+#### `<modify-entity/>`
+```xml
+<!-- modify entity's tag and position by id-->
+<modify-entity pos="3 0 3" id="12">
+    <nbt>
+        {
+            Inventory: [
+                {
+                    Count: 1b,
+                    Slot: 0b,
+                    id: "minecraft:stone_sword",
+                    tag: {
+                        Damage: 0
+                    }
+                }
+            ],
+            SelectedItemSlot: 0,
+            Rotation: [
+                -30f,
+                0f
+            ]
+        }
+    </nbt>
+</modify-entity>
+```
+#### `<rotation/>`
+```xml
+<!--rotate the scene view-->
+<rotation degree="90"/>
+```
+#### `<hightlight/>`
+```xml
+<!--hightlight a block or a face of the block-->
+<highlight pos="0 0 0" duration="70"/>
+<highlight pos="0 0 0" face="UP" duration="70"/>
+```
+#### `<tooltip/>`
+```xml
+<!--Point to a location in the scene and provide a description-->
+<tooltip pos="1.5 1.5 0.5" screen-offset="0.6 0.5" duration = "60" item="minecraft:flint_and_steel">
+    <!--pos: position in the scene, screen-offset: description positon in the compass view-->
+    lit = <style color="0xff00ff00">true</style>
+</tooltip>
+```
 ***
+### Example
 ```xml
 <page>
     <compass tick-scene="true"> <!-- scene="true" height="250" zoom="28" range="5" draggable="false" scalable="false" camaera="perspective" yaw="25" tick-scene="false" can also be set here-->
