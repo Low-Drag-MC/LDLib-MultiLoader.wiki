@@ -8,6 +8,8 @@ Compass Scene is inspired by the ponder. The difference is that you don't need t
 The compass scene consists of many `<frame>`. `<frame>` refers to a chapter/section of the scene animation.
 
 The user can jump back and forth between frames, but not to a specific moment of animation within the frame.
+
+`<description/>`: Describes the frame, shows it on hover tooltips, and has the same syntax as the `<text/>` label.
 ```xml
 <page>
     <compass>
