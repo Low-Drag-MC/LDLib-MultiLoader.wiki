@@ -207,7 +207,7 @@ Now lets review the compass structure:
 
 Lets check how do the aboves actions look like!!
 
-![demo](https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/61049a49-ba82-414f-8aa2-d88eb3084f72)
+![demo2](https://github.com/Low-Drag-MC/LDLib-Architectury/assets/18493855/b7cc80c2-bd2e-405a-8b51-8ccbf0fdff86)
 
 ```xml
 <page>
